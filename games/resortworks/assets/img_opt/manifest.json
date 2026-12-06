@@ -1162,48 +1162,48 @@
  },
  "research_r01": {
   "folder": "research",
-  "recipe": "fa88cef4614f7b71bd3d783b6a061e9391ed909e|483x524|q0.88|lanczos3",
-  "w": 483,
-  "h": 524,
-  "webp": 83430,
-  "png": 374514,
-  "original": 374514
+  "recipe": "cab51e611412dc901fcf59093ab52029dba5b13c|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 36850,
+  "png": 158957,
+  "original": 348612
  },
  "research_r02": {
   "folder": "research",
-  "recipe": "cc5c7f3ad9e14861d3b74703536c1c4d85534760|483x543|q0.88|lanczos3",
-  "w": 483,
-  "h": 543,
-  "webp": 66814,
-  "png": 307325,
-  "original": 307325
+  "recipe": "825437905d7784235b5418ec9bb7d3f701d6d71d|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 31732,
+  "png": 125078,
+  "original": 321473
  },
  "research_r03": {
   "folder": "research",
-  "recipe": "0b853c057fd3e118b08509a0327063498026d830|482x531|q0.88|lanczos3",
-  "w": 482,
-  "h": 531,
-  "webp": 75150,
-  "png": 337639,
-  "original": 337639
+  "recipe": "c267613e5b993108f1d6248ee2fe719b397a2603|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 36740,
+  "png": 159689,
+  "original": 351103
  },
  "research_r04": {
   "folder": "research",
-  "recipe": "3e881416835e24480b4df784cb7e6a5199e81d66|483x543|q0.88|lanczos3",
-  "w": 483,
-  "h": 543,
-  "webp": 88130,
-  "png": 384772,
-  "original": 384772
+  "recipe": "443c8e0c9fe3fdf1fa3682ad0c85d30efa87155b|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 43248,
+  "png": 173875,
+  "original": 383926
  },
  "research_r05": {
   "folder": "research",
-  "recipe": "c2ff31e886fd61b15980dcf375a486543bbc519a|483x523|q0.88|lanczos3",
-  "w": 483,
-  "h": 523,
-  "webp": 102256,
-  "png": 410403,
-  "original": 410403
+  "recipe": "8c64ca591608ceb79381d40fddfaacaf07e9cd54|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 35666,
+  "png": 151290,
+  "original": 335063
  },
  "research_r06": {
   "folder": "research",
@@ -2716,5 +2716,401 @@
   "webp": 266410,
   "png": 0,
   "original": 1732505
+ },
+ "resortworks_app_icon": {
+  "folder": "brand",
+  "recipe": "1ab69f3a76f7746fb28267213e2c264a9e011a68|1024x1024|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1024,
+  "webp": 129234,
+  "png": 1143190,
+  "original": 1143190
+ },
+ "resortworks_bg_title": {
+  "folder": "brand",
+  "recipe": "836b51c9c2d420fe12a3e745ca594450afb48cf4|2400x2400|q0.88|lanczos3",
+  "w": 2400,
+  "h": 2400,
+  "webp": 332780,
+  "png": 4349471,
+  "original": 4349471
+ },
+ "resortworks_bg_world": {
+  "folder": "brand",
+  "recipe": "d97faf27c70bdf6d45c323a3cbaf3e9e4a28a99c|3000x2000|q0.88|lanczos3",
+  "w": 3000,
+  "h": 2000,
+  "webp": 380348,
+  "png": 4695127,
+  "original": 4695127
+ },
+ "item_it01": {
+  "folder": "items",
+  "recipe": "1705e2e984807a702102f371cb41bcbc332cd354|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 25992,
+  "png": 118606,
+  "original": 291253
+ },
+ "item_it02": {
+  "folder": "items",
+  "recipe": "25333709e4c0935a8a7ab7d005b6322d742c95b8|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 23132,
+  "png": 114237,
+  "original": 287104
+ },
+ "item_it03": {
+  "folder": "items",
+  "recipe": "d7c8726fbd7d7b4344689d1e84047869fd2de260|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 25322,
+  "png": 120430,
+  "original": 261340
+ },
+ "item_it04": {
+  "folder": "items",
+  "recipe": "5db20240b0fceda75cefc80ee47f4fd5356f3769|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 26746,
+  "png": 122767,
+  "original": 312556
+ },
+ "item_it05": {
+  "folder": "items",
+  "recipe": "ef705d6fd8294acc87005cea983df21ab4b0635d|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 22244,
+  "png": 110722,
+  "original": 240257
+ },
+ "item_it06": {
+  "folder": "items",
+  "recipe": "3d16c71688ab514969fa5b8191f44c88a48e5458|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 26120,
+  "png": 120587,
+  "original": 303942
+ },
+ "item_it07": {
+  "folder": "items",
+  "recipe": "40ad1e421d35ca38763be16e85bbcbddd79a9b41|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 22824,
+  "png": 81292,
+  "original": 257874
+ },
+ "item_it08": {
+  "folder": "items",
+  "recipe": "b30f90cf590820c671bd736cc97fb45ea2473887|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 29930,
+  "png": 140361,
+  "original": 304982
+ },
+ "item_it09": {
+  "folder": "items",
+  "recipe": "0b759b7ce8764166d05c874497ff32e6a0501ee3|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 28580,
+  "png": 131710,
+  "original": 327546
+ },
+ "item_it10": {
+  "folder": "items",
+  "recipe": "54c3bb7bb0f35b54e01abf1be5eb3eadd1915f10|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 30168,
+  "png": 140424,
+  "original": 304947
+ },
+ "item_it11": {
+  "folder": "items",
+  "recipe": "a4b76e7631e33e1e4be407459d5dc3356968f938|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 29870,
+  "png": 137807,
+  "original": 332108
+ },
+ "item_it12": {
+  "folder": "items",
+  "recipe": "d82b9758a017d57ce29e78d055ab59a368b75529|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 29836,
+  "png": 129712,
+  "original": 282934
+ },
+ "item_it13": {
+  "folder": "items",
+  "recipe": "32fd6f0cffd4e2015b18e94d4b37c8100c85c043|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 21548,
+  "png": 88929,
+  "original": 198714
+ },
+ "item_it14": {
+  "folder": "items",
+  "recipe": "1b031b5b22eded0697a68147c3197e12a0f83005|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 28548,
+  "png": 135953,
+  "original": 335092
+ },
+ "item_it15": {
+  "folder": "items",
+  "recipe": "9a98e5c2414c8a485fbff41359ddc7ac4abd82c2|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 24138,
+  "png": 117448,
+  "original": 261696
+ },
+ "item_it16": {
+  "folder": "items",
+  "recipe": "2b9f7f7756158e6931d8e27266c6c568ca51eb4b|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 32664,
+  "png": 143218,
+  "original": 353471
+ },
+ "item_it17": {
+  "folder": "items",
+  "recipe": "43538b07e6112c0b7ab1e02beed16a3d112c7ea6|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 27964,
+  "png": 118261,
+  "original": 311479
+ },
+ "item_it18": {
+  "folder": "items",
+  "recipe": "efd1c9328cfd7eefe43441e93e0cfef7e8735399|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 26546,
+  "png": 131051,
+  "original": 328143
+ },
+ "item_it19": {
+  "folder": "items",
+  "recipe": "82d8a537f1d683062b96fb10f8557d7e3b72eaf0|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 27646,
+  "png": 119576,
+  "original": 262614
+ },
+ "item_it20": {
+  "folder": "items",
+  "recipe": "d18cfa0b47ba8950889853cd25bcd1281fecea86|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 29168,
+  "png": 117203,
+  "original": 255036
+ },
+ "item_it21": {
+  "folder": "items",
+  "recipe": "4d52d6bba48c01bbd09955924a4f35de158fa404|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 24214,
+  "png": 112084,
+  "original": 276508
+ },
+ "item_it22": {
+  "folder": "items",
+  "recipe": "ac2abf4a5669b806c75522039c83f5423fee7a69|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 29570,
+  "png": 116011,
+  "original": 254343
+ },
+ "item_it23": {
+  "folder": "items",
+  "recipe": "20f5aa34dafae5985e86ceec00d527cf8cea1fe4|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 25650,
+  "png": 109457,
+  "original": 239577
+ },
+ "item_it24": {
+  "folder": "items",
+  "recipe": "da072057356c182189cbf9b94c2dd8d07977fb8b|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 33268,
+  "png": 140547,
+  "original": 306186
+ },
+ "landmark_l01": {
+  "folder": "landmarks",
+  "recipe": "c2bfe93829f23409c0bc4ec5a3757ebf8f8a5ddf|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 232844,
+  "png": 1211365,
+  "original": 1211365
+ },
+ "landmark_l02": {
+  "folder": "landmarks",
+  "recipe": "990b7fb677968faf2379fc51d5982304e237f27a|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 275928,
+  "png": 1235685,
+  "original": 1235685
+ },
+ "landmark_l03": {
+  "folder": "landmarks",
+  "recipe": "338bdeeb525033048adf604a5df2f6171b5bf400|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 270382,
+  "png": 1161142,
+  "original": 1161142
+ },
+ "landmark_l04": {
+  "folder": "landmarks",
+  "recipe": "1ae5556a1a24ce5733af38a64c6b01b6408dfc81|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 194448,
+  "png": 1045949,
+  "original": 1045949
+ },
+ "landmark_l05": {
+  "folder": "landmarks",
+  "recipe": "3de8ffe42e7398eea4376905a1eb56e60e09c90e|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 283890,
+  "png": 1621611,
+  "original": 1621611
+ },
+ "landmark_l06": {
+  "folder": "landmarks",
+  "recipe": "6ef8da1cca977952fe083a2ab8f3b6643df1f087|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 315196,
+  "png": 1646653,
+  "original": 1646653
+ },
+ "landmark_l07": {
+  "folder": "landmarks",
+  "recipe": "7510e745cea0637b5ecd9eb13a88adc03d1a3855|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 356940,
+  "png": 1961831,
+  "original": 1961831
+ },
+ "landmark_l08": {
+  "folder": "landmarks",
+  "recipe": "b5f6c34de757d1ef91819e418789608d6c5923fc|1254x1254|q0.88|lanczos3",
+  "w": 1254,
+  "h": 1254,
+  "webp": 231040,
+  "png": 1252903,
+  "original": 1252903
+ },
+ "rival_owner_rv01": {
+  "folder": "rivals",
+  "recipe": "16eb5066844edc6e88544684ecfff6ef514a006f|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 153396,
+  "png": 1040871,
+  "original": 1040871
+ },
+ "rival_owner_rv02": {
+  "folder": "rivals",
+  "recipe": "abf01a816de27b46517102d9b7253d8d631d6d58|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 163136,
+  "png": 942663,
+  "original": 942663
+ },
+ "rival_owner_rv03": {
+  "folder": "rivals",
+  "recipe": "e39fe0f0f8d3925dbefcfed6b58608a58136e7b2|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 149722,
+  "png": 888903,
+  "original": 888903
+ },
+ "rival_owner_rv04": {
+  "folder": "rivals",
+  "recipe": "5fe1e67149fb070870d1b9540c650d0c9fcc114f|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 131574,
+  "png": 799671,
+  "original": 799671
+ },
+ "rival_owner_rv05": {
+  "folder": "rivals",
+  "recipe": "cbc0fb48d3eb6189298a98ae1d74770f1a0eca67|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 135262,
+  "png": 945699,
+  "original": 945699
+ },
+ "rival_owner_rv06": {
+  "folder": "rivals",
+  "recipe": "695a290fbbbc11ed3aeb37d271dcb9ad15929c11|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 136808,
+  "png": 963307,
+  "original": 963307
+ },
+ "rival_owner_rv07": {
+  "folder": "rivals",
+  "recipe": "eb491c80367a2789de1da9354527d3a943a2dc50|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 162060,
+  "png": 1040086,
+  "original": 1040086
+ },
+ "rival_owner_rv08": {
+  "folder": "rivals",
+  "recipe": "7e9c9ea8ce9499add8eb53e15c3a049072cf1e0f|1024x1536|q0.88|lanczos3",
+  "w": 1024,
+  "h": 1536,
+  "webp": 125318,
+  "png": 755552,
+  "original": 755552
+ },
+ "ui_35": {
+  "folder": "ui",
+  "recipe": "0ced10e1b19f56f7418181abf990ba8acb1a3976|328x328|q0.88|lanczos3",
+  "w": 328,
+  "h": 328,
+  "webp": 31898,
+  "png": 136243,
+  "original": 339940
  }
 }
